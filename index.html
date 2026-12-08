@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101a2c">
+  <title>Invitación | Cena de Promoción - Matías Cruz Díaz</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');
+    *{box-sizing:border-box}
+    body{margin:0;background:#0b1220;color:#f8f1df;font-family:Montserrat,Arial,sans-serif}
+    .page{width:min(100%,760px);margin:0 auto;padding:22px 16px 42px;background:
+      radial-gradient(ellipse at 50% 12%,rgba(198,160,91,.18),transparent 34%),
+      linear-gradient(180deg,#111d31 0%,#17243a 48%,#0e192b 100%);min-height:100vh}
+    .invitation{position:relative;overflow:hidden;border:1px solid rgba(218,185,119,.72);outline:1px solid rgba(218,185,119,.24);outline-offset:-10px;padding:52px 30px 48px;text-align:center}
+    .invitation:before,.invitation:after{content:"✦";position:absolute;color:#d8b875;font-size:25px;opacity:.8}
+    .invitation:before{top:25px;left:28px}.invitation:after{top:25px;right:28px}
+    .topline{letter-spacing:5px;text-transform:uppercase;color:#dfc58f;font-size:11px;font-weight:600}
+    .ornament{color:#d8b875;font-size:25px;margin:23px 0}
+    h1{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;font-size:clamp(42px,9vw,76px);line-height:.94;margin:16px 0;color:#f8efd9}
+    .subtitle{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(23px,5vw,34px);font-style:italic;color:#d8b875;margin:20px 0 12px}
+    .intro{font-size:13px;line-height:1.9;letter-spacing:1.2px;color:#e6e0d3;max-width:470px;margin:0 auto}
+    .name{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(33px,7vw,51px);font-weight:600;line-height:1.1;color:#e4c88d;margin:27px auto 14px}
+    .rule{width:90px;height:1px;background:#c9a96a;margin:26px auto}
+    .details{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:490px;margin:30px auto}
+    .detail{border:1px solid rgba(216,184,117,.45);padding:18px 10px;background:rgba(255,255,255,.025)}
+    .detail .label{display:block;text-transform:uppercase;letter-spacing:2px;font-size:10px;color:#d8b875;margin-bottom:9px}
+    .detail strong{font-family:"Cormorant Garamond",Georgia,serif;font-size:25px;font-weight:500}
+    .location{margin:36px auto 20px;max-width:490px}
+    .location h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:31px;font-weight:500;color:#e4c88d;margin:10px 0}
+    .location p{font-size:13px;line-height:1.8;color:#e6e0d3}
+    .map{display:inline-block;margin-top:12px;padding:14px 24px;border:1px solid #d8b875;color:#f8efd9;text-decoration:none;text-transform:uppercase;letter-spacing:2px;font-size:10px;font-weight:600;transition:.2s}
+    .map:hover{background:#d8b875;color:#101a2c}
+    .closing{font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;font-style:italic;color:#d8b875;line-height:1.4;margin:38px auto 8px}
+    .footer{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:#aeb8c7;margin-top:30px}
+    .stars{color:#d8b875;letter-spacing:12px;font-size:13px;margin:25px 0}
+    @media(max-width:480px){.invitation{padding:48px 20px 40px}.details{gap:8px}.detail{padding:15px 6px}.detail strong{font-size:22px}.topline{letter-spacing:3px;font-size:9px}}
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="invitation">
+      <div class="topline">Una noche para celebrar un gran logro</div>
+      <div class="ornament">✧ ───── ✦ ───── ✧</div>
+      <p class="intro">Con mucha alegría, queremos compartir contigo una ocasión muy especial:</p>
+      <div class="subtitle">Cena de</div>
+      <h1>Promoción</h1>
+      <div class="rule"></div>
+      <p class="intro">En honor a</p>
+      <div class="name">Matías Cruz Díaz</div>
+      <p class="intro">Un logro que marca el comienzo de nuevos sueños y grandes caminos. Será un honor contar con tu presencia para celebrar este momento inolvidable.</p>
+      <div class="stars">✦ ✧ ✦</div>
+      <div class="details">
+        <div class="detail">
+          <span class="label">Día</span>
+          <strong>Sábado</strong>
+          <div style="color:#d8b875;font-size:12px;margin-top:5px">12 de diciembre</div>
+        </div>
+        <div class="detail">
+          <span class="label">Hora</span>
+          <strong>16:00</strong>
+          <div style="color:#d8b875;font-size:12px;margin-top:5px">4:00 de la tarde</div>
+        </div>
+      </div>
+      <div class="rule"></div>
+      <div class="location">
+        <div class="topline">Lugar de celebración</div>
+        <h2>Te esperamos</h2>
+        <p>Consulta la ubicación exacta y acompáñanos en esta celebración tan especial.</p>
+        <a class="map" href="https://maps.app.goo.gl/FLjmMvmsEtRZxTqN6" target="_blank" rel="noopener">Ver ubicación en Google Maps ↗</a>
+      </div>
+      <div class="ornament">✧ ───── ✦ ───── ✧</div>
+      <div class="closing">Tu presencia hará aún más especial<br>esta gran celebración.</div>
+      <div class="footer">Celebrando sueños · Nuevos comienzos</div>
+    </section>
+  </main>
+</body>
+</html>
